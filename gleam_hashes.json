@@ -1,4 +1,22 @@
 {
+  "1.20.0-rc2": {
+    "aarch64-darwin": {
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-aarch64-apple-darwin.tar.gz",
+      "sha256": "sha256-xZ7IAs4KVsEJvx6VVwUb5jtQDT6IZS2c0oDN6l7Aros="
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "sha256-/7s63aX8KzaDxQoXg/Kq9K1BKs1U9e7qs4gTZGHgu9Q="
+    },
+    "x86_64-darwin": {
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-x86_64-apple-darwin.tar.gz",
+      "sha256": "sha256-3zTa4XwWvCc8ixDd4Bxl1kmz2XSMg+A3Wh9iwdAT1uI="
+    },
+    "x86_64-linux": {
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "sha256-1UIWKM6X4XJY6649Dke688ZXvYbzTCGvxX6vQRWnndI="
+    }
+  },
   "1.20.0-rc1": {
     "aarch64-darwin": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc1/gleam-v1.20.0-rc1-aarch64-apple-darwin.tar.gz",
@@ -521,58 +539,40 @@
       "sha256": "sha256-lt2BUDxtE1SeNQNSSZMiByUjZFl1MvhRRFybktIYUYc="
     }
   },
-  "1.14.0-rc1": {
-    "aarch64-darwin": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.14.0-rc1/gleam-v1.14.0-rc1-aarch64-apple-darwin.tar.gz",
-      "sha256": "sha256-MVDBr/mNwdAbBhDaKe1xJIhxqLJz69P+W0zHtQiPCXY="
-    },
-    "aarch64-linux": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.14.0-rc1/gleam-v1.14.0-rc1-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-jeGd4izhNz1fH7hCdtb7agMK9uYfXrjn+Lab51TYkmA="
-    },
-    "x86_64-darwin": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.14.0-rc1/gleam-v1.14.0-rc1-x86_64-apple-darwin.tar.gz",
-      "sha256": "sha256-3ZidYIi3I6sfZ8pj5xLLHoce6dghekKbuhVmnYDcqbM="
-    },
-    "x86_64-linux": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.14.0-rc1/gleam-v1.14.0-rc1-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-8U2o8gvdZvlHu5m/MLFAWiJkzcEt+k4gQlCqYhVvayk="
-    }
-  },
   "latest": {
     "aarch64-darwin": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc1/gleam-v1.20.0-rc1-aarch64-apple-darwin.tar.gz",
-      "sha256": "sha256-wHUpu8X1AMq7R4wYIEpoOC43MqvcUv6utAugjHt8enM="
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-aarch64-apple-darwin.tar.gz",
+      "sha256": "sha256-xZ7IAs4KVsEJvx6VVwUb5jtQDT6IZS2c0oDN6l7Aros="
     },
     "aarch64-linux": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc1/gleam-v1.20.0-rc1-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-eisjKJKWwU4oWyr6lIdRYfGLj3fUCFAxEuQ2FfVWu60="
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-aarch64-unknown-linux-musl.tar.gz",
+      "sha256": "sha256-/7s63aX8KzaDxQoXg/Kq9K1BKs1U9e7qs4gTZGHgu9Q="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc1/gleam-v1.20.0-rc1-x86_64-apple-darwin.tar.gz",
-      "sha256": "sha256-H3VhFmIqfNj35KVjDkWCzkKimGVopcTIyFIVHiuO7rk="
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-x86_64-apple-darwin.tar.gz",
+      "sha256": "sha256-3zTa4XwWvCc8ixDd4Bxl1kmz2XSMg+A3Wh9iwdAT1uI="
     },
     "x86_64-linux": {
-      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc1/gleam-v1.20.0-rc1-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-unV4LOlMNMVj0Ujida59H1SozHy9wim8mGxtDIyCT/c="
+      "url": "https://github.com/gleam-lang/gleam/releases/download/v1.20.0-rc2/gleam-v1.20.0-rc2-x86_64-unknown-linux-musl.tar.gz",
+      "sha256": "sha256-1UIWKM6X4XJY6649Dke688ZXvYbzTCGvxX6vQRWnndI="
     }
   },
   "nightly": {
     "aarch64-darwin": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-aarch64-apple-darwin.tar.gz",
-      "sha256": "sha256-Q0sbpMMmbhX7EDh67kEvGfAjUuKkW2sxACVVnJy2Nyc="
+      "sha256": "sha256-otfB+UwDZQA/R/akdx5DTdkojGpPJVDf6Ihqi5aqPJI="
     },
     "aarch64-linux": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-pm3OqUrKULLbunmNG6mQPXJauGxDaFWbMcpFeoshS1s="
+      "sha256": "sha256-kVwDkzD4bjy7v3w5AB/aCklu+L7SO0leDFTNXftumFA="
     },
     "x86_64-darwin": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-x86_64-apple-darwin.tar.gz",
-      "sha256": "sha256-BiXcNQi5YLodQt9YblwS8O/zbw3oVugx+Q6geCMUso0="
+      "sha256": "sha256-qL+gDCEAi/UaGP/odbmRQ8n6WtjKzcpOdN3FPXQ8RcQ="
     },
     "x86_64-linux": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-50FIF89HYLfbTF8ijWzan+toxYpJIOlqGyr/P0TH8qM="
+      "sha256": "sha256-//SzBKCBrXmIfY4sbZasG6h2wpCxH85pVn/F3zAXJBI="
     }
   }
 }
