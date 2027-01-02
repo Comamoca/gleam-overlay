@@ -560,19 +560,19 @@
   "nightly": {
     "aarch64-darwin": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-aarch64-apple-darwin.tar.gz",
-      "sha256": "sha256-qyiEqidfC0JzBqm/wj2WZPCg42tpw1O+eZRAxpxdVGg="
+      "sha256": "sha256-i4ou7C6O2KBQJMhLYwYnVbei3x3MqrtzMSKgyQbaDFQ="
     },
     "aarch64-linux": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-aarch64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-uRw/pus2xM20SXy0Ix97uDneeZ4YZH4PRYWShZEZEBE="
+      "sha256": "sha256-zxnJNfrob3azVCpTeiNPbQmR6PQK3Vfgl5R64N6GAUQ="
     },
     "x86_64-darwin": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-x86_64-apple-darwin.tar.gz",
-      "sha256": "sha256-ls6OJ9QH10KBqKWIlMTSvDCvBKSDtAUIuugXmY8sa3E="
+      "sha256": "sha256-8XtD6gziOazHGHU1MSv/4ivWgz6WzqbPQxZ+8wWh000="
     },
     "x86_64-linux": {
       "url": "https://github.com/gleam-lang/gleam/releases/download/nightly/gleam-nightly-x86_64-unknown-linux-musl.tar.gz",
-      "sha256": "sha256-P2J2sFI599owdv4gHhduWLh0s5YoeqwkcuaYLEuJxvg="
+      "sha256": "sha256-QoP6deYheNc5l9yf/5x0aoDI3qtYlNksuCcRVf9Gd/M="
     }
   }
 }
